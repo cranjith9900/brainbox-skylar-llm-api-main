@@ -1,0 +1,9 @@
+fastapi
+pydantic
+uvicorn
+chromadb
+azure-storage-blob
+python-dotenv
+openai
+PyPDF2
+requests
